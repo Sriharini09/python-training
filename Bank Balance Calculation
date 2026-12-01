@@ -1,0 +1,32 @@
+Imagine that you are managing a simple bank account, and you need to calculate the balance after a deposit and a withdrawal. Write a program in C language that takes the initial balance, the amount to deposit, and the amount to withdraw as inputs from the user, and then calculates and displays the final balance.
+
+Input Format
+
+First input is an intial balance
+Second inpiut is the deposit amount
+third input is the withdrwal amount
+Constraints
+
+No constraints
+
+Output Format
+
+Execute the final bank balance.
+CODE:
+bal,dep,draw=map(int, input().split())
+bal1 = bal + dep
+bal2 = bal1 - draw
+print(f"Your final balance is: ${bal2}")
+
+Sample Input 0
+
+750 0 250
+Sample Output 0
+
+Your final balance is: $500
+Sample Input 1
+
+0 500 200
+Sample Output 1
+
+Your final balance is: $300
