@@ -16,6 +16,20 @@ The sum of the range value.
 
 If the constraints are more than the input print the statement is "Invalid Input".
 CODE:
+n,m = int(input()),int(input())
+if(n<1 or n>20 or m<1 or m>20):
+    print("Invalid Input")
+else:
+    a = 0
+    b = 1
+    s = 0
+    for i in range(1, m+1):
+        if i >= n:
+            s = s + a
+        c = a + b
+        a = b
+        b = c
+    print(f"The Sum of Fibonacci value is {s:.1f}") 
 Sample Input 0
 
 3
