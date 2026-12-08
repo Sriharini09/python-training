@@ -1,0 +1,32 @@
+Write a program to sort the given string.
+
+Input Format
+
+Input consists of 1 string.
+
+Constraints
+
+No Constraints
+
+Output Format
+
+Output print the ascending order of given string.
+CODE:
+s = input()
+lst = list(s)
+str1 = ""
+for i in range(len(s)):
+    for j in range(i+1,len(s)):
+        if(lst[i]>lst[j]):
+            temp = lst[i]
+            lst[i]=lst[j]
+            lst[j]=temp
+    str1 += lst[i]
+print(f"The sorted string is {str1}")            
+
+Sample Input 0
+
+god
+Sample Output 0
+
+The sorted string is dgo
