@@ -19,14 +19,15 @@ Output Format
 Print the smallest perfect square palindrome greater than N.
 CODE:
 n = int(input())
-num = n + 1
+i = 1
 while True:
-    r = int(num ** 0.5)
-    if r*r == num:
-        if str(num) == str(num)[::-1]:
-            print(num)
+    square = i * i
+    if square > n:
+        rev = int(str(square)[::-1])
+        if square == rev:
+            print(square)
             break
-    num = num + 1
+    i += 1
 Sample Input 0
 
 500
