@@ -80,24 +80,23 @@ Output Format
 The output should be a positive integer number of print the message(if any) given in the problem statement.(Check the output in Example 1, Example 2).
 CODE:
 s = input()
-n = int(input())
+l = int(input())
 
-maximum = 0
+maxi = 0
 
-for i in range(0, len(s), n):
-    count = 0
+for i in range(0, len(s), l):
+    sub = s[i:i+l]
+    count = sub.count('a')
 
-    for j in range(i, min(i+n, len(s))):
-        if s[j] == 'a':
-            count += 1
+    if count > maxi:
+        maxi = count
 
-    if count > maximum:
-        maximum = count
-
-if maximum >= 3:
-    print(f"The Maximum number of a's is {maximum:03d}...")
+if maxi == 3:
+    result = "003..."
 else:
-    print(f"The Maximum number of a's is {maximum:02d}...")
+    result = "0" + str(maxi) + "..."
+
+print("The Maximum number of a's is", result)
 
 Sample Input 0
 
