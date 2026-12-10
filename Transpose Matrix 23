@@ -1,0 +1,59 @@
+Write a program to execute the transpose of the given 2D matrix.
+
+Input Format
+
+first input consists of array size(row and column)
+second input consists of array elements.
+Constraints
+
+No Constraint
+
+Output Format
+
+Execute the transpose of the given matrix
+CODE:
+import sys
+data = list(map(int, sys.stdin.read().split()))
+n = data[0]
+values = data[1:]
+arr = []
+index = 0
+for i in range(n):
+    row = []
+    for j in range(n):
+        row.append(values[index])
+        index += 1
+    arr.append(row)
+print("Array elements are:")
+for i in range(n):
+    for j in range(n):
+        print(arr[i][j], end=" ")
+    print()
+print("Transpose matrix is:")
+for j in range(n):
+    for i in range(n):
+        print(arr[i][j], end=" ")
+    print()
+
+Sample Input 0
+
+3
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Sample Output 0
+
+Array elements are:
+1 2 3
+4 5 6
+7 8 9
+Transpose matrix is:
+1 4 7
+2 5 8
+3 6 9
