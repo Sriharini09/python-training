@@ -38,6 +38,18 @@ Output Format
 
 Output Specification: - Return an integer value representing the number of magical rows.
 CODE:
+r = int(input())
+c = int(input())
+count = 0
+for i in range(r):
+    arr = list(map(int, input().split()))
+    total = 0
+    for j in range(c):
+        if arr[j] % 2 != 0:
+            total += arr[j]
+    if total % 2 == 0 and any(x % 2 != 0 for x in arr):
+        count += 1
+print(count)
 
 Sample Input 0
 
