@@ -1,0 +1,41 @@
+Rhea Pandey’s teacher has asked her to prepare well for the lesson on seasons. When her teacher tells a month, she needs to say the season corresponding to that month. Write a program to solve the above task.
+
+Spring – March to May, Summer – June to August, Autumn – September to November and, Winter – December to February. Month should be in the range 1 to 12. If not the output should be “Invalid month”.
+
+Input Format
+
+One Integer data
+
+Constraints
+
+No Constraints
+
+Output Format
+
+Execute the statement based on the conditions
+CODE:
+s = input()
+n = int(s.split(":")[-1])
+if n < 1 or n > 12:
+    print("Invalid month")
+elif n <= 5 and n >= 3:
+    print("Season:Spring")
+elif n <= 8 and n >= 6:
+    print("Season:Summer")
+elif n <= 11 and n >= 9:
+    print("Season:Autumn")
+else:
+    print("Season:Winter")
+
+Sample Input 0
+
+Enter the month:3
+Sample Output 0
+
+Season:Spring
+Sample Input 1
+
+Enter the month:15
+Sample Output 1
+
+Invalid month
